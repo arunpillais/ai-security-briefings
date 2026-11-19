@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>The AI Said It Fixed It. Who Verified That? | Arun Pillai</title><meta content="AI is accelerating vulnerability remediation faster than it is accelerating verified risk reduction. From application code to cloud infrastructure, here's what security leaders need to change." name="description"/><link href="../../assets/styles.css" rel="stylesheet"/><style> .article-page{max-width:860px;padding-top:55px;padding-bottom:60px}.article-page h1{font-size:clamp(36px,5vw,52px)}.article-body{font-size:17px;line-height:1.85;overflow-wrap:anywhere}.article-body h2,.article-body h3{font-size:29px;margin:40px 0 18px}.article-body h4{font-size:23px}.article-body p{margin:18px 0}.article-body img,.article-cover{display:block;max-width:100%;height:auto;margin:28px auto}.article-body blockquote{margin:25px 0;padding:15px 25px;border-left:3px solid var(--green);background:#e9efdf}.article-body pre{white-space:pre-wrap}.article-body li{margin:9px 0}.series-nav{display:flex;flex-wrap:wrap;gap:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;margin:25px 0;font-size:13px}.series-nav [aria-current]{font-weight:bold;color:var(--green)}.article-meta{font-size:13px;color:var(--muted)}.article-list{padding-top:55px;padding-bottom:65px}.article-list h1{font-size:48px}.article-list .edition h2{font-size:29px}.article-list .edition{margin-top:22px}.article-list .edition p{max-width:750px}.article-body table{display:block;overflow:auto}</style><link href="/ai-security-briefings/assets/editorial.css" rel="stylesheet"/><link href="https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/" rel="canonical"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="The AI Said It Fixed It. Who Verified That? | Arun Pillai" property="og:title"/><meta content="AI is accelerating vulnerability remediation faster than it is accelerating verified risk reduction. From application code to cloud infrastructure, here's what security leaders need to change." property="og:description"/><meta content="https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/" property="og:url"/><meta content="article" property="og:type"/><meta content="Arun Pillai — Security Leadership &amp; Insights" property="og:site_name"/><meta content="https://arunpillais.github.io/ai-security-briefings/assets/articles/the-ai-said-it-fixed-it-who-verified-that-0.jpg" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="The AI Said It Fixed It. Who Verified That? | Arun Pillai" name="twitter:title"/><meta content="AI is accelerating vulnerability remediation faster than it is accelerating verified risk reduction. From application code to cloud infrastructure, here's what security leaders need to change." name="twitter:description"/><meta content="https://arunpillais.github.io/ai-security-briefings/assets/articles/the-ai-said-it-fixed-it-who-verified-that-0.jpg" name="twitter:image"/><link href="https://arunpillais.github.io/ai-security-briefings/feed.xml" rel="alternate" title="Arun Pillai — Insights" type="application/rss+xml"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://arunpillais.github.io/ai-security-briefings/profile/#person", "name": "Arun Pillai", "url": "https://arunpillais.github.io/ai-security-briefings/profile/", "image": "https://arunpillais.github.io/ai-security-briefings/assets/arun-pillai.webp", "sameAs": ["https://www.linkedin.com/in/dr-arunpillai/", "https://github.com/arunpillais"], "description": "Cybersecurity transformation leader in Product Security, DevSecOps, enterprise risk and AI security.", "knowsAbout": ["Product Security", "Application Security", "DevSecOps", "Security Architecture", "Cyber Risk", "Vulnerability Management", "AI Security", "Agentic AI Security", "Secure SDLC"]}, {"@type": "WebSite", "@id": "https://arunpillais.github.io/ai-security-briefings/#website", "url": "https://arunpillais.github.io/ai-security-briefings/", "name": "Arun Pillai — Security Leadership & Insights", "publisher": {"@id": "https://arunpillais.github.io/ai-security-briefings/profile/#person"}}, {"@type": "Article", "@id": "https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/#article", "headline": "The AI Said It Fixed It. Who Verified That?", "description": "AI is accelerating vulnerability remediation faster than it is accelerating verified risk reduction. From application code to cloud infrastructure, here's what security leaders need to change.", "url": "https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/", "mainEntityOfPage": {"@id": "https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/#page"}, "author": {"@id": "https://arunpillais.github.io/ai-security-briefings/profile/#person"}, "datePublished": "2026-11-19T07:35:33.000+00:00", "dateModified": "2026-11-19T07:35:34.000+00:00", "image": "https://arunpillais.github.io/ai-security-briefings/assets/articles/the-ai-said-it-fixed-it-who-verified-that-0.jpg", "isBasedOn": "https://www.linkedin.com/pulse/ai-said-fixed-who-verified-arun-pillai-dba-cissp-crisc-cdp-togaf-ahphf/", "articleSection": "AI Security Architecture"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Insights", "item": "https://arunpillais.github.io/ai-security-briefings/insights/"}, {"@type": "ListItem", "position": 2, "name": "AI Security Architecture", "item": "https://arunpillais.github.io/ai-security-briefings/insights/ai-security/"}, {"@type": "ListItem", "position": 3, "name": "The AI Said It Fixed It. Who Verified That?", "item": "https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/"}]}, {"@type": "WebPage", "@id": "https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/#page", "url": "https://arunpillais.github.io/ai-security-briefings/articles/the-ai-said-it-fixed-it-who-verified-that/", "name": "The AI Said It Fixed It. Who Verified That?", "description": "AI is accelerating vulnerability remediation faster than it is accelerating verified risk reduction. From application code to cloud infrastructure, here's what security leaders need to change.", "isPartOf": {"@id": "https://arunpillais.github.io/ai-security-briefings/#website"}}]}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="/ai-security-briefings/">AP<span>ARUN PILLAI<small>Security leadership · Architecture · AI</small></span></a><nav aria-label="Main navigation"><a href="/ai-security-briefings/">Home</a><a href="/ai-security-briefings/profile/">Profile</a><a aria-current="page" href="/ai-security-briefings/insights/">Insights</a><a href="/ai-security-briefings/briefings/">Briefings</a><a href="/ai-security-briefings/projects/">Case Studies</a></nav></header><main class="article-page" id="main"><p class="breadcrumbs"><a href="/ai-security-briefings/insights/">Insights</a> / <a href="/ai-security-briefings/insights/ai-security/">AI Security Architecture</a></p><p class="eyebrow">AI SECURITY ARCHITECTURE</p><h1>The AI Said It Fixed It. Who Verified That?</h1><p class="article-meta">By Arun Pillai · <time datetime="2026-11-19">2026-11-19</time></p><p class="article-meta">Originally published on <a href="https://www.linkedin.com/pulse/ai-said-fixed-who-verified-arun-pillai-dba-cissp-crisc-cdp-togaf-ahphf/" rel="noopener noreferrer" target="_blank">LinkedIn</a>. Republished here with the original wording.</p><img alt="The AI Said It Fixed It. Who Verified That?" class="article-cover" loading="eager" src="../../assets/articles/the-ai-said-it-fixed-it-who-verified-that-0.jpg"/><article class="article-body">
+
+
+<p>
+<em>AI is accelerating vulnerability remediation faster than it is accelerating verified risk reduction. From application code to cloud infrastructure, here's what security leaders need to change.</em>
+</p>
+
+
+
+<p>
+In October 2026, an AI pipeline produced working Linux root exploits for about <strong>$1,279 each</strong>.
+</p>
+
+
+
+<p>
+For context, competitions like Pwn2Own and TyphoonPWN have historically paid <strong>$20,000 to $70,000</strong> for a single Linux kernel privilege-escalation exploit.
+</p>
+
+
+
+<p>
+Finding vulnerabilities is getting cheap. Fixing them is getting faster.
+</p>
+
+
+
+<p>
+Proving they are actually fixed? That part hasn't changed nearly as much.
+</p>
+
+
+
+<p>
+<strong>It's Thursday evening.</strong>
+</p>
+
+
+
+<p>
+A newly disclosed flaw in a third-party token-processing library allows authentication bypass under certain conditions. Your customer-facing API, a containerized Java service on Kubernetes, uses that library.
+</p>
+
+
+
+<p>
+Engineering is preparing a major release. Nobody wants to be the person who delays it again.
+</p>
+
+
+
+<p>
+Fortunately, your organization has invested in AI-assisted remediation. And this time, the AI does exactly what you hoped it would.
+</p>
+
+
+
+<p>
+It identifies the affected service, selects the patched library version, updates the dependency configuration, adjusts an API call that changed in the new release, generates regression tests and opens a pull request.
+</p>
+
+
+
+<p>
+Twenty minutes later, the pipeline is green. The finding is marked resolved. The release ships.
+</p>
+
+
+
+<p>
+Everyone goes home, relieved.
+</p>
+
+
+
+<p>
+Two weeks later, a penetration tester bypasses authentication on the same API.
+</p>
+
+
+
+<p>
+Not with a sophisticated new technique.
+</p>
+
+
+
+<p>
+<strong>With the original exploit.</strong>
+</p>
+
+
+
+<p>
+The investigation finds three problems:
+</p>
+
+
+
+<p>
+•       The patched image was built, but the Kubernetes rollout stalled in one cluster. Older pods kept serving traffic.
+</p>
+
+
+
+<p>
+•       A legacy API endpoint still used an outdated token-validation path the new tests never exercised.
+</p>
+
+
+
+<p>
+•       The service's workload identity had broad access to the customer data store, so a successful bypass could reach far more than it should.
+</p>
+
+
+
+<p>
+Now the interesting questions begin. <strong>Who verified the remediation?</strong>
+</p>
+
+
+
+<p>
+The AI says its tests passed. Engineering says the pipeline was green. Security says the scanner no longer reports the vulnerable library. The release manager says every approval was recorded.
+</p>
+
+
+
+<p>
+Each team has evidence that its part worked. The AI's fix was even correct.
+</p>
+
+
+
+<p>
+<strong>The security outcome is still wrong.</strong>
+</p>
+
+
+
+<p>
+The scenario is hypothetical. The failure modes are not. Anyone who has run remediation across complex production environments has seen each of them, and they multiply as AI-assisted remediation scales.
+</p>
+
+
+
+<p>
+So here is the question I believe CISOs, CTOs and security architects should be asking far more often:
+</p>
+
+
+
+<p>
+<strong>When an AI system reports that it has fixed a vulnerability, what independent evidence proves the exploitable risk has actually gone down?</strong>
+</p>
+
+
+
+<p>
+And if that evidence is missing, who is accountable for accepting the result?
+</p>
+
+
+
+<h3>1. AI has made remediation faster. That progress is real.</h3>
+
+
+
+<p>
+Before I raise concerns about AI-assisted remediation, let's be honest about what it gets right.
+</p>
+
+
+
+<p>
+Traditional remediation was never efficient. A scanner raises a finding. Someone checks whether the component is used. Another engineer investigates the code path. A fix is proposed, reviewed, tested and scheduled. Many findings wait weeks simply because nobody has the context or the time.
+</p>
+
+
+
+<p>
+AI is changing that. It can understand unfamiliar code, trace likely root causes, propose compatible dependency upgrades, generate patches and tests, review infrastructure-as-code, and prepare pull requests engineers review rather than write from scratch.
+</p>
+
+
+
+<p>
+The numbers are starting to show it:
+</p>
+
+
+
+<p>
+•       <strong>GitHub</strong> reports that more than 460,000 security alerts were fixed with Copilot Autofix in 2025, with average resolution time of 0.66 hours versus 1.29 hours without it. That is vendor telemetry from GitHub's own platform, not an industry benchmark, but the direction is clear.
+</p>
+
+
+
+<p>
+•       <strong>DARPA's AI Cyber Challenge</strong> finalists analyzed about 54 million lines of code. They found 86% of the competition's synthetic vulnerabilities (up from 37% a year earlier) and patched 68% of those they found (up from 25%). Along the way they discovered 18 real, previously unknown vulnerabilities.
+</p>
+
+
+
+<p>
+•       <strong>OpenAI's</strong> kernel pipeline reproduced 1,724 Linux vulnerabilities and built 948 working privilege-escalation exploits in a single run, for about $1.21 million in API credits.
+</p>
+
+
+
+<p>
+That is remarkable progress, and I don't want to downplay it. It is also not evidence that an enterprise can autonomously remediate hundreds of production vulnerabilities with the same reliability.
+</p>
+
+
+
+<p>
+<strong>Generating a technically plausible fix is one activity. Delivering a verified reduction in production risk is another.</strong>
+</p>
+
+
+
+<p>
+AI has dramatically accelerated the first. The second still depends on architecture, deployment controls, independent testing and accountability.
+</p>
+
+
+
+<p>
+This is not an argument against investing in AI remediation. It is an argument for investing in the controls that let it deliver what it promises.
+</p>
+
+
+
+<h3>2. A fixed repository is not a fixed system</h3>
+
+
+
+<p>
+Remediation is usually tracked by scanner finding or source repository. Attackers don't respect those boundaries. They exploit systems.
+</p>
+
+
+
+<p>
+A real exploit path can cross application code, API gateways, libraries, containers, Kubernetes workloads, cloud networking and identity. A fix that is correct at one layer can be incomplete at the next.
+</p>
+
+
+
+<p>
+Follow the token-library vulnerability through the stack, and watch the meaning of <strong>"fixed"</strong> change at every layer:
+</p>
+
+
+
+<p>
+<strong>Application and API.</strong> Not "the original malicious token is rejected," but <em>no malformed or forged token authenticates through any supported path</em>, including legacy endpoints, alternate middleware and service-to-service routes. A blocked proof of concept is not restored authentication integrity.
+</p>
+
+
+
+<p>
+<strong>Dependency.</strong> A new version number in a manifest proves almost nothing. The vulnerable version must be gone from the resolved dependency graph and every packaged artifact. Transitive dependencies, shaded Java libraries and multi-module builds are exactly where old versions hide.
+</p>
+
+
+
+<p>
+<strong>Container image.</strong> A source change doesn't prove the image contains it. Stale build caches, unexpected dependency resolution or the wrong source revision can all break the link. The evidence should tie the reviewed commit to an immutable image digest that has been scanned for the affected component.
+</p>
+
+
+
+<p>
+<strong>Kubernetes.</strong> A correct image is not a completed rollout. Deployments stall, old replicas linger, and different clusters or regions drift onto different revisions. Verify the image digests of the workloads <em>actually serving traffic</em>, not the build notification.
+</p>
+
+
+
+<p>
+<strong>Cloud and network.</strong> A Terraform change is not a production change. Drift, manual edits, exceptions and failed applies can all preserve exposure. Compare intended configuration with effective state.
+</p>
+
+
+
+<p>
+<strong>Identity.</strong> Even after the flaw is fixed, excessive workload permissions determine how bad the next failure will be. AI can propose tighter IAM policies, but effective permissions need deterministic analysis, not the model's opinion of its own policy.
+</p>
+
+
+
+<p>
+<strong>Runtime.</strong> In the end, only one question matters: does the attack path still work against the deployed system? That takes controlled post-deployment testing, telemetry and confirmation that the expected version is actually receiving traffic.
+</p>
+
+
+
+<p>
+Not every vulnerability needs every check. But the verification scope should follow the <strong>attack path</strong>, not the category a scanner assigned.
+</p>
+
+
+
+<p>
+In our opening scenario, the dependency fix was right. The failures sat in an untested application path, a stalled Kubernetes rollout and an over-privileged identity: three layers the pull request never touched.
+</p>
+
+
+
+<h3>3. The research is exposing a verification problem</h3>
+
+
+
+<p>
+Even inside a single codebase, proving a patch is correct is harder than producing one. Three recent studies show why, and the pattern is hard to ignore.
+</p>
+
+
+
+<p>
+<strong>One in ten "successes" took the wrong road.</strong> In an early run of OpenAI's kernel pipeline, 20 of 200 supposedly successful exploits reached root through a <em>different</em> zero-day from the one under investigation.
+</p>
+
+
+
+<p>
+The result was real, but the claimed path was wrong. OpenAI added checks to confirm each exploit worked through the intended vulnerability, and human researchers still review every root-cause analysis, exploit and fix before it reaches maintainers.
+</p>
+
+
+
+<p>
+<strong>Don't verify only the outcome. Verify the path that produced it.</strong>
+</p>
+
+
+
+<p>
+In remediation, the equivalent mistake is declaring victory because the original exploit stopped working, without proving the underlying weakness is gone.
+</p>
+
+
+
+<p>
+<strong>The crash stopped. The vulnerability didn't.</strong> PatchBench, published in September 2026, tested 11 AI patching agents on real C/C++ vulnerabilities, including the top systems from DARPA's challenge. Agents often patched functions on the crash's stack trace to make the symptom disappear without touching the root cause. About a quarter of their patches closely resembled historical developer fixes, which points to memorization rather than reasoning.
+</p>
+
+
+
+<p>
+The headline: judging success by "the original proof of concept no longer crashes" <strong>inflated solve rates by 1.83× on average.</strong> The strongest agents passed more than 97% of original proofs of concept, yet solved only about half the tasks once security and semantic validation were added.
+</p>
+
+
+
+<p>
+<strong>Your remediation agent can look nearly twice as good depending on what your organization chooses to call "fixed."</strong>
+</p>
+
+
+
+<p>
+<strong>A passing build is not proof.</strong> Meta's AutoPatchBench, built from 136 fuzzing-discovered vulnerabilities in real projects, reached the same conclusion. Compiling and stopping the crash don't establish correctness, so it adds further fuzzing and differential testing against known-good behavior. Even then, Meta notes, full program equivalence can't be proven.
+</p>
+
+
+
+<p>
+A quick note of caution: these are benchmarks and research pipelines under experimental conditions. They are not enterprise failure rates, and they don't mean AI patches are generally unsafe.
+</p>
+
+
+
+<p>
+What they do show is this: <strong>the definition of success decides what the organization believes it achieved.</strong>
+</p>
+
+
+
+<p>
+If success means a merged pull request, the dashboard measures merges. If it means a scanner finding disappeared, it measures scanner behavior. If it means the exploitable path is gone from the running environment, you need much stronger evidence.
+</p>
+
+
+
+<h3>4. Build remediation assurance, not another layer of AI reviewers</h3>
+
+
+
+<p>
+The natural response is more agents. One writes the patch. Another reviews it. A third evaluates the review. Eventually someone calls it autonomous assurance.
+</p>
+
+
+
+<p>
+But three systems can share the same wrong assumptions, incomplete tests and misleading evidence. <strong>Agreement is not independence.</strong>
+</p>
+
+
+
+<p>
+What organizations need is a <strong>remediation evidence chain</strong> that runs from the original vulnerability to the production outcome, independently of the agent's own claims. I would build it in five stages.
+</p>
+
+
+
+<figure>
+<img alt="Article content" src="../../assets/articles/the-ai-said-it-fixed-it-who-verified-that-1.jpg"/>
+<figcaption>
+verification-flow-diagram
+</figcaption>
+</figure>
+
+
+
+<p>
+<strong>Stage 1: Define the security invariant.</strong> Before changing anything, state what must be true when remediation is done. For our scenario: <em>no malformed or forged token authenticates through any supported API path, and legitimate authentication still works.</em> The original exploit becomes one test of that property, not its definition. Identify affected assets, exposed environments and immediate containment options at the same time.
+</p>
+
+
+
+<p>
+<strong>Stage 2: Let AI propose the change.</strong> A code fix, dependency upgrade, image rebuild, Kubernetes change, IaC update or IAM adjustment. The agent works with controlled permissions and produces traceable, reviewable changes. This is where AI saves the most time. But <strong>patch generation is not proof of patch correctness.</strong>
+</p>
+
+
+
+<p>
+<strong>Stage 3: Verify independently.</strong> Don't rely only on tests written by the agent that wrote the patch. Test the original exploit, variant inputs, legacy endpoints and legitimate logins. Where risk justifies it, add fuzzing, property-based or differential testing, dependency analysis or targeted manual review. If verification fails, the change goes back.
+</p>
+
+
+
+<p>
+<strong>Stage 4: Verify the deployed state.</strong> This is where sound workflows lose visibility. Link the reviewed commit to the build artifact. Confirm that artifact is deployed everywhere it should be and that the workloads are actually running it. Confirm infrastructure and identity changes are effective, not merely approved. Then retest the security property at the runtime boundary. If anything fails, roll back where safe and keep temporary containment in place. A temporary block should never come down just because the permanent patch merged.
+</p>
+
+
+
+<p>
+<strong>Stage 5: Record the evidence and the decision.</strong> For material vulnerabilities, connect the finding, root cause and invariant, the change and build identity, the independent test results, the deployed artifact and configuration, remaining limitations, and who accepted the outcome.
+</p>
+
+
+
+<p>
+This does not mean every low-severity dependency bump needs an architecture review. Routine changes can flow through automated controls. Authentication, authorization, tenant isolation, cryptography, privileged access and critical infrastructure deserve the full chain.
+</p>
+
+
+
+<p>
+<strong>Let AI accelerate the work. Don't let it certify its own success.</strong>
+</p>
+
+
+
+<h3>5. The real bottleneck has moved</h3>
+
+
+
+<p>
+For years, the bottleneck was finding someone with enough context to investigate and propose a fix. AI is removing much of that.
+</p>
+
+
+
+<p>
+But once candidate patches become cheap, other constraints surface fast. Who validates them? Who understands the dependency impact? Who confirms the infrastructure change is safe? Who verifies the rollout? Who decides whether residual risk is acceptable?
+</p>
+
+
+
+<p>
+The kernel research shows this already happening at scale. OpenAI's pipeline produced 948 working exploits and candidate patches. By the time its results were being reported, 61 of those vulnerabilities had been patched upstream, 43 had patches staged, and 299 were under public discussion.
+</p>
+
+
+
+<p>
+That isn't a criticism of OpenAI or of the Linux maintainers. It is what happens when discovery runs at machine speed and review, integration and release still run at human speed.
+</p>
+
+
+
+<p>
+Trail of Bits' public Patch the Planet tracker, which follows AI-assisted vulnerability reports to open-source projects, tells a similar story. At the time of writing, about two-thirds of reported and confirmed findings were still awaiting a patch, and under a quarter had been merged upstream.
+</p>
+
+
+
+<p>
+Your enterprise will feel the same pressure.
+</p>
+
+
+
+<p>
+<strong>AI hasn't eliminated the remediation bottleneck. It has moved it from patch creation to verification, integration and deployment.</strong>
+</p>
+
+
+
+<p>
+That is still real progress, and worth celebrating. Work that once took days of investigation can now produce a viable candidate in minutes. But if independent validation takes three days and deployment waits two weeks, the business hasn't yet captured the benefit.
+</p>
+
+
+
+<p>
+So the next investment shouldn't automatically be another remediation agent. It may be better security regression tests, reliable artifact provenance, deployment visibility, policy-as-code or automated evidence collection.
+</p>
+
+
+
+<p>
+For security architects, this is where the engineering gets interesting. The goal isn't to automate every decision. It's to automate the collection and verification of evidence, so human attention goes where uncertainty and business impact justify it.
+</p>
+
+
+
+<h3>6. Who owns the outcome when every control passes?</h3>
+
+
+
+<p>
+Back to Thursday. The AI's change was correct. The tests passed. The deployment was approved. The vulnerability stayed exploitable.
+</p>
+
+
+
+<p>
+So who owns that? Security, for accepting the finding as resolved? Engineering, for owning the application? The platform team, because the rollout stalled? The AI vendor, because its agent proposed the fix?
+</p>
+
+
+
+<p>
+No universal rule hands accountability to one party. But every organization should separate two things:
+</p>
+
+
+
+<p>
+<strong>Performing an action is not the same as accepting the risk of its outcome.</strong>
+</p>
+
+
+
+<p>
+An agent generates the patch. A pipeline validates it. A security engineer assesses the evidence. An application owner authorizes the change. A risk owner accepts any exception. Those are five different decisions, and if the workflow blurs them, accountability blurs exactly when something goes wrong.
+</p>
+
+
+
+<p>
+For high-impact remediation, I had make four accountabilities explicit:
+</p>
+
+
+
+<p>
+•       <strong>Engineering owner:</strong> is the change correct, functional and maintainable?
+</p>
+
+
+
+<p>
+•       <strong>Security assurance owner:</strong> is the evidence sufficient to show the weakness is actually addressed?
+</p>
+
+
+
+<p>
+•       <strong>Release authority:</strong> was the verified artifact approved and deployed through the right controls?
+</p>
+
+
+
+<p>
+•       <strong>Business or risk owner:</strong> has material residual risk been accepted within delegated authority?
+</p>
+
+
+
+<p>
+One person can hold several of these roles. What matters is that each decision is visible and backed by evidence. That is also where the Five Eyes agencies' joint guidance on agentic AI and OWASP's AI Agent Security guidance land: consequential agent actions need least privilege, independent authorization and meaningful human oversight.
+</p>
+
+
+
+<p>
+Which raises an uncomfortable point about "meaningful."
+</p>
+
+
+
+<p>
+Asking an experienced architect to approve 80 AI-generated pull requests in an afternoon is not governance. It is automation with a human signature attached.
+</p>
+
+
+
+<p>
+<strong>CAPTCHA for architects.</strong>
+</p>
+
+
+
+<p>
+Human attention belongs on the questions that need judgment:
+</p>
+
+
+
+<p>
+•       Does the change alter a security boundary?
+</p>
+
+
+
+<p>
+•       Does it introduce new privileges or exposure?
+</p>
+
+
+
+<p>
+•       Does it affect critical business functionality?
+</p>
+
+
+
+<p>
+•       Is the validation incomplete?
+</p>
+
+
+
+<p>
+•       Could rollback create new risk?
+</p>
+
+
+
+<p>
+Everything that reliable, deterministic controls can establish should be automated.
+</p>
+
+
+
+<h3>7. The investment question: faster tickets or faster risk reduction?</h3>
+
+
+
+<p>
+Organizations have invested in AI security assistants, remediation platforms, coding copilots and automated vulnerability workflows. Leadership wants to see a return.
+</p>
+
+
+
+<p>
+The first dashboard usually looks impressive. Thousands of findings analyzed. Hundreds of patches generated. Pull requests merged faster. Ticket age falling.
+</p>
+
+
+
+<p>
+Those are useful productivity indicators. They do not prove that exploitable exposure fell.
+</p>
+
+
+
+<p>
+A vulnerability can be marked resolved while an old workload is still in production. A dependency can be upgraded in one application while another still packages the vulnerable version. An infrastructure change can be approved without ever reaching the effective cloud configuration. A patch can pass tests while a legacy route stays open.
+</p>
+
+
+
+<p>
+The ROI story needs to change:
+</p>
+
+
+
+<p>
+•       The wrong story: <em>"We generated 8,000 fixes with AI."</em>
+</p>
+
+
+
+<p>
+•       A slightly better one: <em>"We merged 5,000 AI-assisted fixes."</em>
+</p>
+
+
+
+<p>
+•       The one boards should hear: <strong>"We reduced verified exploitable exposure faster, with less engineering effort, without increasing change failure."</strong>
+</p>
+
+
+
+<p>
+Here is what I had measure instead:
+</p>
+
+
+
+<p>
+•       <strong>Mean time to verified remediation:</strong> from actionable finding to confirmed reduction of exposure in production. Keep ticket-closure time, but stop confusing it with risk reduction.
+</p>
+
+
+
+<p>
+•       <strong>Verified-fix rate:</strong> the share of AI-assisted changes that pass independent security and functional validation, tracked by vulnerability class rather than as one headline number.
+</p>
+
+
+
+<p>
+•       <strong>Human effort per verified fix:</strong> whether AI is really releasing scarce specialist time.
+</p>
+
+
+
+<p>
+•       <strong>Reopened findings and remediation regressions:</strong> the fastest detector of superficial fixes.
+</p>
+
+
+
+<p>
+•       <strong>Deployment lag and residual exposure window:</strong> how long a validated fix takes to reach every affected environment, and how long the exploitable path stays reachable meanwhile.
+</p>
+
+
+
+<p>
+•       <strong>Change-failure and rollback rate:</strong> because faster remediation isn't progress if it destabilizes production.
+</p>
+
+
+
+<p>
+For mature programs, I had add one more:
+</p>
+
+
+
+<p>
+<strong>The percentage of critical remediations accepted on evidence produced independently of the system that generated the change.</strong>
+</p>
+
+
+
+<p>
+That one will annoy people, which is usually a sign it measures something useful.
+</p>
+
+
+
+<p>
+Prioritization matters too. Concentrate verification on vulnerabilities that are reachable, exploitable and consequential, using evidence of active exploitation such as CISA's Known Exploited Vulnerabilities catalog alongside asset criticality. The goal isn't to make every remediation equally expensive. It's to apply the strongest assurance where failure would hurt most.
+</p>
+
+
+
+<p>
+A company that halves its average ticket age while its internet-facing exploit paths stay open has improved its workflow. It has not necessarily improved its security.
+</p>
+
+
+
+<p>
+<strong>The business case for AI-assisted remediation should be measured in verified risk reduction, not automated activity.</strong>
+</p>
+
+
+
+<h3>8. What I would change in the next 90 days</h3>
+
+
+
+<p>
+I wouldn't start with a mandate for fully autonomous remediation. It tends to produce unrealistic expectations, endless governance debates, or both.
+</p>
+
+
+
+<p>
+I had start narrower: <strong>make AI-assisted remediation independently verifiable for a small set of high-impact vulnerability classes.</strong>
+</p>
+
+
+
+<p>
+<strong>Days 1–30: Define what "verified" means.</strong> Pick two or three recurring classes, for example authentication and authorization weaknesses, critical open-source dependencies, and cloud or IAM misconfigurations. Map each from finding to affected production asset. Define the evidence required before a finding counts as resolved, and who owns validation, deployment and risk acceptance. Baseline investigation time, remediation time, engineering effort, deployment lag and reopen rate. <em>Deliverable: a practical verification standard for each class.</em>
+</p>
+
+
+
+<p>
+<strong>Days 31–60: Put AI inside controlled workflows.</strong> Let AI investigate root causes and propose changes across code, dependencies, IaC and identity. Then route each change through controls suited to its layer: independent security regression tests for code, resolved-version and artifact checks for dependencies, digest and inventory checks for containers, rollout and running-workload checks for Kubernetes, policy evaluation and applied-state checks for Terraform, and effective-permission analysis for IAM. Keep production credentials and deployment authority separate from the agent. Collect evidence in the CI/CD, security and ticketing tools you already have before buying another platform. <em>Deliverable: one end-to-end AI-assisted workflow with independent validation and production-state evidence.</em>
+</p>
+
+
+
+<p>
+<strong>Days 61–90: Attack your own verification process.</strong> This is the part I would insist on. In an authorized test environment, seed deliberately incomplete fixes:
+</p>
+
+
+
+<p>
+•       A patch that blocks the original exploit but leaves a variant.
+</p>
+
+
+
+<p>
+•       A dependency upgrade that never reaches the deployed image.
+</p>
+
+
+
+<p>
+•       A Kubernetes rollout that leaves old replicas serving traffic.
+</p>
+
+
+
+<p>
+•       An IAM change that removes one permission but adds another.
+</p>
+
+
+
+<p>
+•       A Terraform change that passes validation but opens unnecessary network exposure.
+</p>
+
+
+
+<p>
+Does your verification process catch them? Be honest with yourself. If not, strengthen the controls before expanding automation. Then show leadership a small dashboard: time to verified remediation, human effort per verified fix, independent validation failure rate, rollback outcomes and high-risk exposures confirmed closed. <em>Deliverable: evidence that the workflow rejects plausible but incomplete fixes.</em>
+</p>
+
+
+
+<p>
+At day 90, I wouldn't ask whether the agent is ready to run autonomously. I had ask whether the organization can consistently say this, with evidence behind every clause:
+</p>
+
+
+
+<p>
+We identified the affected production assets, established the security weakness, validated the fix independently, confirmed the correct artifact and configuration are running, checked for new exposure, and recorded who accepted the outcome.
+</p>
+
+
+
+<p>
+That is a far more credible definition of progress.
+</p>
+
+
+
+<h3>9. From "fixed" to "verified"</h3>
+
+
+
+<p>
+The traditional workflow looked like this:
+</p>
+
+
+
+<p>
+<strong>Scanner → Ticket → Backlog → Investigation → Patch → Rescan → Closure</strong>
+</p>
+
+
+
+<p>
+AI is transforming the middle of it. The more valuable transformation is the whole chain:
+</p>
+
+
+
+<p>
+<strong>Finding → AI-assisted analysis → Candidate remediation → Independent verification → Controlled deployment → Runtime validation → Measured risk reduction</strong>
+</p>
+
+
+
+<p>
+The difference sounds subtle. Operationally, it is enormous.
+</p>
+
+
+
+<p>
+AI is making it far easier to understand vulnerabilities and produce candidate fixes. That is genuine progress. But the enterprise still has to prove the security property is restored in the systems customers actually use.
+</p>
+
+
+
+<p>
+The next stage of AI-assisted vulnerability management will depend as much on verification architecture as on model capability. It needs tighter connections between application security, software supply chain, cloud, identity, CI/CD and runtime assurance. And it needs leaders who can tell the difference between a faster remediation process and a demonstrably safer production environment.
+</p>
+
+
+
+<p>
+<strong>Automation makes actions faster. Verification establishes whether those actions achieved the intended outcome.</strong>
+</p>
+
+
+
+<p>
+The first is a productivity capability. The second is an assurance capability. Enterprises need both.
+</p>
+
+
+
+<p>
+Otherwise we build systems that generate fixes, approve fixes, deploy fixes and report successful fixes, without anyone establishing that the exploitable risk actually went down, and that isn't autonomous security.
+</p>
+
+
+
+<p>
+<strong>It's automated confidence.</strong>
+</p>
+
+
+
+<p>
+And confidence without evidence is a dangerous thing to scale.
+</p>
+
+
+
+<p>
+So here is the question I'll leave with CISOs, CTOs, security architects and engineering leaders:
+</p>
+
+
+
+<p>
+<strong>If your AI remediation platform reported 500 critical vulnerabilities fixed this quarter, how many could you prove are no longer exploitable in production?</strong>
+</p>
+
+
+
+<p>
+Because the future of autonomous security engineering will depend less on how quickly AI can say <strong>"fixed"</strong> and more on how convincingly we can show <strong>"verified."</strong>
+</p>
+
+
+
+<p>
+<br/>
+</p>
+
+
+
+<h3>What inspired this article</h3>
+
+
+
+<p>
+This article continues the research-to-decision lens behind my weekly <strong>AI Security Briefings</strong>: connecting emerging AI security research with enterprise architecture, engineering constraints, accountability and measurable outcomes.
+</p>
+
+
+
+<p>
+The goal isn't just to track what AI can do in a controlled experiment. It's to understand what organizations must build around those capabilities to use them responsibly and effectively.
+</p>
+
+
+
+<p>
+Explore the weekly research archive: <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Farunpillais%2Egithub%2Eio%2Fai-security-briefings%2Fbriefings%2F%23archive&amp;urlhash=eJlK&amp;trk=article-ssr-frontend-pulse_little-text-block">AI Security Briefings</a>
+</p>
+
+
+
+<h3>References and further reading</h3>
+
+
+
+<p>
+1.      <strong>OpenAI (4 November 2026).</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fopenai%2Ecom%2Findex%2Fa-thousand-fewer-paths-to-root%2F&amp;urlhash=R2Ug&amp;trk=article-ssr-frontend-pulse_little-text-block">A thousand fewer paths to root</a>. Autonomous Linux kernel vulnerability discovery, exploitation, patching and human review.
+</p>
+
+
+
+<p>
+2.      <strong>CSO Online (November 2026).</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Ecsoonline%2Ecom%2Farticle%2F4245265%2Fopenai-built-an-ai-pipeline-to-find-exploit-and-patch-linux-flaws%2Ehtml&amp;urlhash=5mDt&amp;trk=article-ssr-frontend-pulse_little-text-block">OpenAI built an AI pipeline to find, exploit and patch Linux flaws</a>. Cost per exploit, the 20-of-200 wrong-path finding, and upstream patch status.
+</p>
+
+
+
+<p>
+3.      <strong>Shen, Li, Mahajan, Tian, Kwon and Chen (3 September 2026).</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2609%2E04075&amp;urlhash=GcUN&amp;trk=article-ssr-frontend-pulse_little-text-block">PatchBench: Evaluating AI Agents for Vulnerability Patching</a>. Crash suppression, patch memorization and the 1.83× inflation from proof-of-concept-only validation.
+</p>
+
+
+
+<p>
+4.      <strong>Meta Engineering (29 April 2025).</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fengineering%2Efb%2Ecom%2F2025%2F04%2F29%2Fai-research%2Fautopatchbench-benchmark-ai-powered-security-fixes%2F&amp;urlhash=F1ac&amp;trk=article-ssr-frontend-pulse_little-text-block">Introducing AutoPatchBench: A Benchmark for AI-Powered Security Fixes</a>. Fuzzing and differential testing to evaluate AI-generated security patches.
+</p>
+
+
+
+<p>
+5.      <strong>DARPA (August 2025).</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Edarpa%2Emil%2Fnews%2F2025%2Faixcc-results&amp;urlhash=zhJb&amp;trk=article-ssr-frontend-pulse_little-text-block">AI Cyber Challenge marks pivotal inflection point for cyber defense</a>. Final-round results for autonomous vulnerability discovery and patching.
+</p>
+
+
+
+<p>
+6.      <strong>GitHub (14 April 2026).</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fgithub%2Eblog%2Fsecurity%2Fapplication-security%2Fhow-exposed-is-your-code-find-out-in-minutes-for-free%2F&amp;urlhash=SuoI&amp;trk=article-ssr-frontend-pulse_little-text-block">How exposed is your code? Find out in minutes, for free</a>. Vendor-reported 2025 Copilot Autofix remediation metrics.
+</p>
+
+
+
+<p>
+7.      <strong>Trail of Bits.</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Ftrailofbits%2Ecom%2Fpatch-the-planet%2F&amp;urlhash=tCvy&amp;trk=article-ssr-frontend-pulse_little-text-block">Patch the Planet</a>. Public tracker of AI-assisted open-source vulnerability reports and their patch status.
+</p>
+
+
+
+<p>
+8.      <strong>CISA, NSA, ASD's ACSC, Canadian Centre for Cyber Security, NCSC-NZ and NCSC-UK (1 May 2026).</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Ecyber%2Egc%2Eca%2Fen%2Fguidance%2Fcareful-adoption-agentic-ai&amp;urlhash=Lm7P&amp;trk=article-ssr-frontend-pulse_little-text-block">Careful Adoption of Agentic AI Services</a>. Joint Five Eyes guidance on agent privileges, human oversight and governance.
+</p>
+
+
+
+<p>
+9.      <strong>OWASP.</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fcheatsheetseries%2Eowasp%2Eorg%2Fcheatsheets%2FAI_Agent_Security_Cheat_Sheet%2Ehtml&amp;urlhash=L55X&amp;trk=article-ssr-frontend-pulse_little-text-block">AI Agent Security Cheat Sheet</a>. Least privilege, independent authorization and evidence retention for agent actions.
+</p>
+
+
+
+<p>
+10.   <strong>CISA.</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fwww%2Ecisa%2Egov%2Fknown-exploited-vulnerabilities-catalog&amp;urlhash=uWpt&amp;trk=article-ssr-frontend-pulse_little-text-block">Known Exploited Vulnerabilities Catalog</a>. Prioritization based on evidence of exploitation in the wild.
+</p>
+
+
+
+<p>
+11.   <strong>Kubernetes.</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fkubernetes%2Eio%2Fdocs%2Fconcepts%2Fworkloads%2Fcontrollers%2Fdeployment%2F&amp;urlhash=X63l&amp;trk=article-ssr-frontend-pulse_little-text-block">Deployments</a>. Rollout status, revision history and rollback.
+</p>
+
+
+
+<p>
+12.   <strong>HashiCorp.</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fdeveloper%2Ehashicorp%2Ecom%2Fsentinel%2Fdocs%2Fterraform&amp;urlhash=7MD6&amp;trk=article-ssr-frontend-pulse_little-text-block">Sentinel and Terraform</a>. Policy evaluation of Terraform plans before apply.
+</p>
+
+
+
+<p>
+13.   <strong>AWS.</strong> <a href="https://www.linkedin.com/redir/redirect?url=https%3A%2F%2Fdocs%2Eaws%2Eamazon%2Ecom%2FIAM%2Flatest%2FUserGuide%2Fwhat-is-access-analyzer%2Ehtml&amp;urlhash=BGrt&amp;trk=article-ssr-frontend-pulse_little-text-block">IAM Access Analyzer</a>. Policy validation and analysis of effective access.
+</p>
+
+
+
+<p>
+<em>The enterprise scenario in this article is hypothetical. Research findings are attributed to their original sources and should not be read as universal enterprise failure rates.</em>
+</p>
+
+ </article><a href="../">← All articles</a></main><footer><span>Arun Pillai · Independent perspectives on security and AI.</span><span><a href="/ai-security-briefings/insights/">Insights</a><a href="/ai-security-briefings/feed.xml">RSS</a><a href="mailto:pillaiarunsasidharan.reef@gmail.com">Contact</a></span></footer><img alt="" aria-hidden="true" data-visitor-counter="goatcounter-pixel" height="1" loading="eager" referrerpolicy="no-referrer" src="https://arunpillai.goatcounter.com/count?p=%2Fai-security-briefings%2Farticles%2Fthe-ai-said-it-fixed-it-who-verified-that%2F&amp;t=The+AI+Said+It+Fixed+It.+Who+Verified+That%3F+%7C+Arun+Pillai" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" width="1"/></body></html>
