@@ -327,6 +327,53 @@
           "limitations": "Vendor-authored external-observation study. Version matching and network or credential signals indicate potential exposure, not confirmed compromise; private deployments and permissions inside customer environments are invisible. MCP percentages describe findings, not the proportion of companies compromised."
         }
       ]
+    },
+    {
+      "id": "2026-11-20",
+      "date": "2026-11-20",
+      "status": "published",
+      "title": "AI Security: Detect Agentic Intrusions, Govern Coding Context, Build Lifecycle Evidence",
+      "summary": "Three sources published 16–18 November connect observed adversary use of agentic security tooling, measurable controls for AI-generated code, and lifecycle governance and containment. The strongest evidence is operational observation and benchmark measurement; forecasts about future autonomy and control effectiveness remain bounded claims.",
+      "topics": [
+        "AI/LLM security",
+        "Secure SDLC for AI",
+        "AI-assisted security engineering"
+      ],
+      "items": [
+        {
+          "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+          "publisher": "Google Threat Intelligence Group — Aurora Blum, Kelli Vanderlee, Jess Xia and David Mainor",
+          "date": "2026-11-16",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+          "mustRead": true,
+          "whatChanged": "GTIG and Mandiant report observed use of open-source agentic penetration-testing frameworks during live intrusions and describe an exposed multi-agent exploit_agent staging system configured to compare patches, identify vulnerabilities, draft exploits and execute them without a human in the loop.",
+          "whyItMatters": "Security architecture must detect orchestrator and tool behavior, not only model prompts, and shorten patch, exposure and containment cycles. Track agent-framework fingerprints, abnormal scan volume, automated exploit chains, stolen model credentials and rapid post-patch targeting.",
+          "worthReading": "Read Executive Summary, Multi-Agent Frameworks in Cyber Intrusions, Use of Agents in Vulnerability Research and Development, and the mitigation sections.",
+          "limitations": "Provider telemetry and selected investigations do not establish prevalence or complete victim outcomes. Observed agent use is demonstrated evidence; predictions of more autonomous and stealthier operations are forecasts."
+        },
+        {
+          "title": "SCW AI Trust Index — AI-generated code security benchmark",
+          "publisher": "Secure Code Warrior",
+          "date": "2026-11-17",
+          "url": "https://www.securecodewarrior.com/product/ai-trust-index",
+          "mustRead": false,
+          "whatChanged": "The second index moves testing into a common agent harness across 11 language and framework stacks and adds functional checks. In 284 comparable model-stack combinations, two curated security rule sets reduced summed measured risk by 33% and 46%; a generic instruction reduced it by 18% and increased risk in 83 cases.",
+          "whyItMatters": "Treat the model, harness, framework and curated security context as versioned SDLC configuration. Use the benchmark to select test hypotheses, but retain code review, static analysis, dependency scanning and exploitability validation as release evidence.",
+          "worthReading": "Read the methodology and risk-score formula, What changed from July 2026, security-guidance comparisons, functional correctness and Limitations.",
+          "limitations": "Vendor-authored, point-in-time benchmark using one application specification, three open-source scanners and one harness. It excludes dependency scanning, varies scanner coverage by stack and does not statistically test the observed differences."
+        },
+        {
+          "title": "Managing frontier AI risk: From training to deployment",
+          "publisher": "OpenAI",
+          "date": "2026-11-18",
+          "url": "https://openai.com/index/managing-frontier-ai-risk/",
+          "mustRead": false,
+          "whatChanged": "OpenAI consolidates its frontier-risk lifecycle around safety cases, deployment pacing, isolated training and evaluation environments, activation and action monitoring, rapid stop mechanisms, and incident-driven control changes. It links to a disclosed DNS path that bypassed network restrictions and the resulting mitigations.",
+          "whyItMatters": "Enterprise AI governance should connect capability thresholds to deployment conditions, independent boundary enforcement, runtime telemetry, stop authority and post-incident evidence. A policy approval without live containment and rollback is incomplete.",
+          "worthReading": "Read the lifecycle overview, Containing models and improving safeguards, Incident response and disclosure, and the linked DNS, monitorability and action-review evidence.",
+          "limitations": "Vendor framework overview that aggregates linked internal evidence, not independent validation or a transferable control standard. Several claims describe processes and intended controls rather than measured control effectiveness."
+        }
+      ]
     }
   ]
 }
