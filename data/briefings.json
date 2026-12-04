@@ -432,6 +432,64 @@
           "limitations": "Preprint evaluating one self-evolving defense in AgentDojo with small repeated samples and selected models. The poisoning path requires the protected agent first to follow the underlying injection, and cross-model effects vary; results do not establish prevalence across production adaptive defenses."
         }
       ]
+    },
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "status": "published",
+      "title": "AI Security: Reassess Offensive Capability, Bind Intent, Observe Tool Effects",
+      "summary": "Four primary sources published or substantially updated 1–3 December move the security discussion beyond model prompts: frontier models completed a hardened cyber range, MCP authorization needed task-level execution constraints, malicious tool code required runtime observation, and a deterministic verifier outperformed model-only review. The results are important but remain bounded by simulated environments, preprints and trusted-component assumptions.",
+      "topics": [
+        "AI/LLM security",
+        "Secure SDLC for AI",
+        "AI-assisted security engineering"
+      ],
+      "items": [
+        {
+          "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, AISI's hardest cyber range",
+          "publisher": "UK AI Security Institute — Cyber and Autonomous Systems team",
+          "date": "2026-12-01",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "mustRead": true,
+          "whatChanged": "With deployment cyber safeguards disabled, GPT-6.2 Astra completed all 12 runs and GPT-6 Astra all 11 uninterrupted runs of a threat-modelled network with no deliberately planted compromise route; GPT-5.6 Sol completed none. The models formed hypotheses, adapted tools and performed experimental security research while executing the end-to-end attack.",
+          "whyItMatters": "Senior leaders should refresh cyber risk assumptions, exposure-reduction priorities and validation cadence. Security engineering should test whether detection and response can interrupt machine-paced multi-step attacks, while offensive-security governance should separate capability evaluation from authorized production use and preserve strict isolation and evidence.",
+          "worthReading": "Read What is the Zero Energy cyber range, Key findings, Limitations, Implications and What this means for defenders; pair it with the linked technical report and NCSC response.",
+          "limitations": "Simulated, smaller-than-enterprise network with no active defenders, cloud systems, users or internet. A setup error gave models unintended internal access without credentials, effectively testing from assumed compromise. Safeguards were disabled, so the result demonstrates capability, not public-deployment incident likelihood, stealth or persistence."
+        },
+        {
+          "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+          "publisher": "Ridwan Amure and Precious Sanni — arXiv",
+          "date": "2026-12-02",
+          "url": "https://arxiv.org/html/2612.03586v1",
+          "mustRead": false,
+          "whatChanged": "The paper adds a signed per-task passport and an MCP proxy that constrains tools and resources, semantically checks in-scope calls and escalates high-risk actions. Passport checks stopped every tested scope and resource escalation; the inspector reduced tested in-scope misuse from 100% to at most 4.2% while passing 85.3–88.2% of benign calls.",
+          "whyItMatters": "OAuth scope alone does not establish that an authorized tool call serves the user's task. Enterprise agent gateways should bind short-lived authority to task, resource, arguments and approval context, then log the exact decision at the protocol boundary instead of relying on the agent to police itself.",
+          "worthReading": "Read the threat model, task-passport design, SemFW enforcement pipeline, Tables 3–7, AgentDojo provenance experiment and Tamarin protocol analysis.",
+          "limitations": "Preprint using a fixed corpus and model-based semantic inspector. Clean end-to-end task completion with issued passports remains untested, benign-call pass rates leave operational friction, and the guarantee depends on correct policy issuance, trusted components and authenticated human approval."
+        },
+        {
+          "title": "ShieldNet: Network-Level Guardrails against Supply-Chain Vulnerabilities in Agentic Systems",
+          "publisher": "Zhuowen Yuan, Zhaorun Chen, Zhen Xiang and colleagues — UIUC, UChicago, USMA, eBay, Johns Hopkins, UCSB and Virtue AI / arXiv",
+          "date": "2026-12-02",
+          "url": "https://arxiv.org/html/2604.04426v2",
+          "mustRead": false,
+          "whatChanged": "The substantially updated paper defines MCP Tool Trojans: malicious implementation code that preserves benign descriptions and outputs while probing or exfiltrating at runtime. MCPTrojanBench injects 29 network-visible attacks into 139 real MCP servers, producing more than 24,000 trojaned instances. ShieldNet reports 0.995 trace-level F1 with 0.8% false positives.",
+          "whyItMatters": "Tool-description scanners and prompt defenses cannot see malicious code that never enters model context. Secure SDLC and agent-platform reviews should validate tool provenance and dependencies, isolate execution, restrict egress, decrypt and inspect permitted traffic where lawful, and correlate network effects with the initiating agent task.",
+          "worthReading": "Read Sections 1 and 3–6, the attack taxonomy, benchmark construction, Table 10, generalization tests and deployment and overhead analysis.",
+          "limitations": "Preprint benchmark uses injected attacks and controlled traffic rather than measured production prevalence. TLS interception creates privacy, key-management and compatibility concerns; encrypted or non-network effects may evade the approach, and reported generalization does not prove robustness to adaptive attackers."
+        },
+        {
+          "title": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+          "publisher": "Wenjun Yang, Eyhab Al-Masri and Tianhao Wang — arXiv",
+          "date": "2026-12-01",
+          "url": "https://arxiv.org/html/2612.00864v1",
+          "mustRead": false,
+          "whatChanged": "Across eight models and 5,669 scored episodes, an undefended agent produced policy-violating privacy configurations in 19.3% of malicious episodes; prompt hardening reduced this to 3.8%. A separate code verifier using trusted registry facts recorded no violating approval across 114,553 generated proposals and 1,840 verified malicious episodes.",
+          "whyItMatters": "When a control outcome can be recomputed, the deterministic gate should carry the guarantee and the model should only propose or further restrict it. Apply the pattern to remediation agents, release gates and policy automation: isolate trusted facts, calculate invariants independently, reject unverifiable outputs and never let an LLM reviewer weaken a deterministic decision.",
+          "worthReading": "Read the threat model, benchmark and six attack families, Section 5 verifier design and guarantee, Table III, Sections 7.1–7.5 and the Layer-1 checks in Appendix C.",
+          "limitations": "Preprint focused on one differential-privacy policy with closed-form ground truth, pure epsilon-DP and trusted-registry integrity. Extending the guarantee requires correctly formalizing each domain's policy; real enterprise exceptions, incomplete facts and verifier defects remain unresolved."
+        }
+      ]
     }
   ]
 }
