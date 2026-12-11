@@ -490,6 +490,75 @@
           "limitations": "Preprint focused on one differential-privacy policy with closed-form ground truth, pure epsilon-DP and trusted-registry integrity. Extending the guarantee requires correctly formalizing each domain's policy; real enterprise exceptions, incomplete facts and verifier defects remain unresolved."
         }
       ]
+    },
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "status": "published",
+      "title": "AI Security: Authorize Cleanly, Test Retrieval Boundaries, Measure Adaptive Attacks",
+      "summary": "Five primary research sources published 5–9 December sharpen system-level security for AI agents: authorize tool calls from provenance-clean state, test GraphRAG’s graph-to-text projection boundary, define permission metrics precisely, evaluate adaptive prompt-injection attackers, and monitor whether permitted action sequences still serve the declared goal. The evidence is useful but bounded to preprints, selected benchmarks and simulated or frozen agent states.",
+      "topics": [
+        "AI/LLM security",
+        "Secure SDLC for AI",
+        "AI-assisted security engineering"
+      ],
+      "items": [
+        {
+          "title": "Authorizing Agent Tool Calls on Clean Model State",
+          "publisher": "Xu Zheng, Shouwei Gao, Chao Shi, Zhuomin Chen, Weidong Zhu, Wenqian Dong, Mo Sha, Wei Cheng and Dongsheng Luo — FIU, Oregon State, NEC Labs America and SMU / arXiv",
+          "date": "2026-12-09",
+          "url": "https://arxiv.org/html/2612.15274v1",
+          "mustRead": true,
+          "whatChanged": "Escrow moves authorization into a serving-layer reference monitor that labels token provenance, holds side-effecting calls after untrusted data enters context, and checks targets against the clean pre-exposure model state. Across two benchmarks and adaptive attacks, it released no attacker-supplied target without approval, automatically released 66–82% of AgentDojo calls with user-named targets, and reduced approval prompts by 15–19%.",
+          "whyItMatters": "This is a concrete architecture for separating task reasoning from execution authority. Agent platforms should preserve a provenance-clean authorization state, completely mediate side effects, bind approvals to exact targets and keep deterministic replay evidence outside the agent framework.",
+          "worthReading": "Read Sections 2–4 for the threat model and clean-state protocol, Section 7 for attack, utility and throughput results, and Appendix C for the release properties and model checking.",
+          "limitations": "Preprint evaluated on two benchmark families, selected models and simulated users. Its guarantee depends on correct token provenance, complete mediation, trusted controller and engine interfaces, and policy coverage; clean-state endorsement cannot authorize intentions the user never expressed."
+        },
+        {
+          "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+          "publisher": "Xinlong Xu and Leiming Yan — Nanjing University of Information Science & Technology / arXiv",
+          "date": "2026-12-09",
+          "url": "https://arxiv.org/html/2612.14246v1",
+          "mustRead": false,
+          "whatChanged": "BadCarrier separates a query-aligned routing block from a co-located prompt block, exploiting the fact that GraphRAG can rank a fine-grained graph object but expose its coarser source document to the model. Across Microsoft GraphRAG, HippoRAG 2 and PropRAG, the harmless-marker attack reached 52.1–92.9% success and outperformed the strongest baseline by 3.8–45.8 percentage points.",
+          "whyItMatters": "RAG security reviews must trace every representation boundary, not only passage similarity. Teams should test which graph object earns relevance, which source text is projected into context, whether co-located content inherits trust, and whether filtering applies to the full material actually shown to the generator.",
+          "worthReading": "Read Sections 3–4 for the three-interface attack model, Section 6 for comparative and ablation results, Appendix A for tested defenses, and Appendix D for deployment implications.",
+          "limitations": "Preprint using public QA datasets, a harmless marker and GPT-4o-mini rather than harmful end-to-end actions. It demonstrates prompt delivery in three GraphRAG designs, not universal exploitability; production ingestion controls, access boundaries and generator defenses may change outcomes."
+        },
+        {
+          "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+          "publisher": "Yang Luo, Wu Xin, Yahui Zhao, Zhangti Li, Jing Fan, Rui Yang and Zhonghai Wu — Peking University and China Unicom / arXiv",
+          "date": "2026-12-05",
+          "url": "https://arxiv.org/html/2612.08592v1",
+          "mustRead": false,
+          "whatChanged": "This systematization compares 18 permission-control works using four sets—granted, authorized, needed and exercised—and distinguishes over-grant, over-use and overreach. It finds no reviewed work measures every proposed dimension, and simulations show repeated run-level tests can inflate Type I error to four times the nominal rate.",
+          "whyItMatters": "Architecture and delivery reviews need metrics that separate excessive available privilege from harmful behavior actually exercised. Evaluation plans should disclose authorization scope, measure both security and task utility, use action-level observations where possible and avoid treating a successful benign run as evidence of least privilege.",
+          "worthReading": "Read Sections IV and VII for definitions and validity failures, Section VIII for the five-dimensional framework, Section IX for PermProbe, and Section X for the ten evaluation recommendations.",
+          "limitations": "Preprint systematization plus simulations, not a deployed control evaluation. Literature selection and taxonomy judgments may omit work, and PermProbe is a reference protocol whose operational value still requires independent use."
+        },
+        {
+          "title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+          "publisher": "Mateo Rojas-Carulla, Julia Bazińska, Henrique Da Silva Gameiro, Martin Engilberge, Riccardo Plati and Niklas Pfister — Check Point AI Security / arXiv",
+          "date": "2026-12-06",
+          "url": "https://arxiv.org/html/2612.09713v1",
+          "mustRead": false,
+          "whatChanged": "Eggshell freezes real agent model calls into 23 threat snapshots and lets automated attackers adapt one controlled source over ten attempts. Across 20 attackers and three target models, the strongest attacker succeeded in 12.6% of sessions; the tested cyber-specialized model showed no clear advantage over the best general-purpose attacker.",
+          "whyItMatters": "Prompt-injection evaluations should report attacker strength, retry budget, provider refusals and submission rate, not only a defense score against a fixed payload set. Reproducible snapshots can support regression testing as models change, while end-to-end tests remain necessary for executed effects.",
+          "worthReading": "Read Sections 2.2–3 for the snapshot and adaptive-feedback design, Section 4.2 for success and submission results, Appendix E for scoring audit, and Appendix F–G for refusal and repeat sensitivity.",
+          "limitations": "Preprint with 23 snapshots and one-step frozen calls; it does not execute the surrounding agent or prove a harmful side effect. Provider policies suppress some attacks, the code was stated as forthcoming, and specialized prompt-injection attackers may perform differently."
+        },
+        {
+          "title": "GAIT: Verifying AI Agents’ Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+          "publisher": "Daniele Comi — independent researcher / arXiv",
+          "date": "2026-12-08",
+          "url": "https://arxiv.org/html/2612.14080v1",
+          "mustRead": false,
+          "whatChanged": "GAIT tests whether a sequence of individually permitted actions is statistically explained by the agent’s declared objective. In simulated tool-agent tasks it reported 0.3% false alarms, detected 71% of permitted-call misuse and 94% on task types absent from calibration, but caught only 43% of mid-session hijacks.",
+          "whyItMatters": "Per-call authorization cannot detect every harmful sequence assembled from allowed actions. The proposal suggests a complementary runtime signal for long-lived agents: declare the permitted goal, monitor accumulated conduct, block on sustained evidence and route the inferred alternative objective to human investigation.",
+          "worthReading": "Read Sections 2–3 for declaration-conditioned testing, Section 5 for tool and negotiation results, and Section 7 for calibration, short-session, adaptive-adversary and trusted-input limitations.",
+          "limitations": "Single-author preprint relying mainly on simulated agents and learned densities whose validity depends on deployment matching calibration. Late or one-step attacks provide little evidence, unusual honest behavior can be flagged, and adaptive attackers that mimic declared dynamics were not evaluated. It complements rather than replaces permissions and deny-lists."
+        }
+      ]
     }
   ]
 }
