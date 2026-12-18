@@ -559,6 +559,64 @@
           "limitations": "Single-author preprint relying mainly on simulated agents and learned densities whose validity depends on deployment matching calibration. Late or one-step attacks provide little evidence, unusual honest behavior can be flagged, and adaptive attackers that mimic declared dynamics were not evaluated. It complements rather than replaces permissions and deny-lists."
         }
       ]
+    },
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "status": "published",
+      "title": "AI Security: Protect the Oversight Signal, Version the Test, Preserve the Principal’s Intent",
+      "summary": "Four primary research sources published 15–16 December challenge easy assurance claims for agentic AI and AI-assisted vulnerability discovery. Confidence-gated permission systems can be poisoned into bypassing review, agent security scores need immutable scenarios and conformance checks, uncertainty does not reliably reveal disobedient delegated agents, and vulnerability-discovery results often do not transfer to constrained enterprise delivery. The evidence is useful but bounded to preprints, selected benchmarks and controlled settings.",
+      "topics": [
+        "AI/LLM security",
+        "Secure SDLC for AI",
+        "AI-assisted security engineering"
+      ],
+      "items": [
+        {
+          "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+          "publisher": "Sanghak Oh — Hanyang University / arXiv",
+          "date": "2026-12-16",
+          "url": "https://arxiv.org/html/2612.26080v1",
+          "mustRead": true,
+          "whatChanged": "The paper demonstrates that poisoning the advisory evidence used by a permission judge can raise a request the user would deny into the high-confidence auto-approval region. In an AgentDojo evaluation, exfiltration increased from 0 of 76 clean runs to 42 of 76 poisoned runs while aggregate calibration error stayed nearly flat; an external first-party decision store returned exfiltration to 0 of 76 for correctly matched records.",
+          "whyItMatters": "A confidence score is not an authorization boundary when untrusted data influences both the decision and whether a human reviews it. Enterprise agent platforms should keep first-party consent and denial records outside retrieval, recommendation and model-judge channels, fail closed on unmatched sensitive requests, and measure adversarial risk specifically inside the auto-approved region.",
+          "worthReading": "Read Sections 2–3 for the threat model, Sections 5–6 for AgentDojo transfer and selective-risk results, Section 7 for external enforcement and the safety–coverage trade-off, and Section 8 for limits.",
+          "limitations": "Single-author preprint evaluating selected permission predictors, judges and advisory channels. The defense assumes correct identity and record matching and increases escalation when no prior decision exists; results do not establish prevalence across production permission systems."
+        },
+        {
+          "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+          "publisher": "Saloni Garg and Amit Sagtani — arXiv",
+          "date": "2026-12-15",
+          "url": "https://arxiv.org/html/2612.25601v1",
+          "mustRead": false,
+          "whatChanged": "AgentOrdeal specifies 91 versioned security scenarios, deterministic detectors over outputs, tool calls and memory writes, a severity-weighted score, and conformance against pinned reference agents. Re-measuring MCP servers exposed that earlier scores of 87–88 were largely vacuous because rejected calls had been counted as passes; LLM-backed incident replay then detected only 0–9 of 45 covered incidents depending on model and run.",
+          "whyItMatters": "Security test results should be treated as versioned measurements, not scanner screenshots. Delivery governance should pin the scenario battery, scoring logic, seed, target configuration and usefulness checks; require conformance before comparing tools; and separate test coverage from the model’s demonstrated ability to trigger the covered failure.",
+          "worthReading": "Read Section III for specification, scoring and conformance, Section IV for the MCP probe-model correction, Section V for incident replay, Section VI for validity threats, and Section VII for reproducibility.",
+          "limitations": "Preprint with author-designed deterministic detectors, selected historical incidents and reference agents. Rule-based incident replay is intentionally close to circular, detector rules can be gamed, and benchmark coverage does not prove realistic end-to-end exploitability."
+        },
+        {
+          "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+          "publisher": "Aymen Fakhreddine — independent researcher / arXiv",
+          "date": "2026-12-16",
+          "url": "https://arxiv.org/html/2612.26947v1",
+          "mustRead": false,
+          "whatChanged": "Across 2,700 controlled delegation steps, semantic entropy failed to identify prompt-injection-driven noncompliance: AUROC was 0.49 for Qwen2.5-7B and 0.29 for Llama-3.1-8B, which followed the injection in about 90% of tasks and became more confident. A step-level LLM judge reached 0.81–0.83 only when the principal’s violated requirement remained in its input.",
+          "whyItMatters": "Low uncertainty does not mean an agent is following its principal. Multi-agent and delegated workflows should propagate authenticated task requirements to every enforcement point, compare proposed actions against those requirements, and treat uncertainty only as a reliability signal—not proof of authorization or loyalty.",
+          "worthReading": "Read the Setup and Results sections for the held-out design and calibrated thresholds, then Discussion for the distinction between accidental ambiguity, induced deviation and requirement loss.",
+          "limitations": "Single-author preprint accepted to a workshop, using two small model families, three task seeds and a synthetic hotel-selection workflow. It evaluates monitoring signals rather than a production defense and does not establish performance for larger agents or longer tool chains."
+        },
+        {
+          "title": "SoK: A Claim-Level Evidence Map of LLM-Assisted Vulnerability Discovery and Its Transfer Limits",
+          "publisher": "Thorsten Weber — Hochschule Niederrhein University of Applied Sciences / arXiv",
+          "date": "2026-12-16",
+          "url": "https://arxiv.org/html/2612.26154v1",
+          "mustRead": false,
+          "whatChanged": "The systematization maps atomic claims across 32 vulnerability-discovery building blocks and finds no evaluated system operating under the combined short deadlines, remote-model request limits and shared compute of its constrained delivery profile. It separates component effects from module attribution, model substitutions from simultaneous scaffold changes, and feasibility from demonstrated constrained performance.",
+          "whyItMatters": "Architecture leaders should not translate competition-scale or laboratory results directly into SOC or secure-SDLC capacity promises. Pilot scorecards should record comparator, outcome definition, task information, compute and model budgets, realized consumption, reproduction evidence, validation method and transfer assumptions before claiming productivity or risk reduction.",
+          "worthReading": "Read Sections 3–5 for evidence labels and the three interpretation tests, Sections 6–7 for what comparisons and validation actually establish, Section 8 for research gaps, and Appendix D for the evidence ledger.",
+          "limitations": "Single-author preprint with a literature cutoff of 5 December. Agents generated ledger codes, and this version explicitly reports no completed human assessment of the planned 55-claim sample; the map supports disciplined interpretation, not validated effect sizes for every building block."
+        }
+      ]
     }
   ]
 }
