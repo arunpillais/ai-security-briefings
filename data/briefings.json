@@ -617,6 +617,41 @@
           "limitations": "Single-author preprint with a literature cutoff of 5 December. Agents generated ledger codes, and this version explicitly reports no completed human assessment of the planned 55-claim sample; the map supports disciplined interpretation, not validated effect sizes for every building block."
         }
       ]
+    },
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "status": "published",
+      "title": "AI Security: Bind Task Authority and Enforce Below the Tool Layer",
+      "summary": "Two new primary papers merit this week’s shortlist. AgentGuard evaluates externally enforced task authorization, while an OS-capability vision paper identifies the enforcement gap beneath tool APIs. One supplies bounded benchmark evidence; the other is a research agenda, not a demonstrated defense.",
+      "topics": [
+        "AI/LLM security",
+        "Secure SDLC for AI"
+      ],
+      "items": [
+        {
+          "title": "AgentGuard: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+          "publisher": "Radouane Bouchekir, Damir Safin and Dian Balta — fortiss / arXiv",
+          "date": "2026-12-22",
+          "url": "https://arxiv.org/html/2612.36688v1",
+          "mustRead": true,
+          "whatChanged": "Combines authenticated delegation with task-scoped policy synthesis and external enforcement. Across six models on AgentDojo, authors report near-zero benchmark attack success with utility within one percentage point of the undefended agent, but episode time increases 5.6-fold.",
+          "whyItMatters": "Editorial implication: separate standing credentials from authority for the current request. Require explicit policy, independent enforcement and auditable decision premises; measure latency as well as security and task completion.",
+          "worthReading": "Sections II–V for threat model, delegation, bounded synthesis and enforcement; Section VI for utility and overhead; Appendix C for the scope of formal verification.",
+          "limitations": "Preprint using AgentDojo and selected attack templates. Formal policy checks do not prove that natural-language intent was translated correctly. Output corruption, in-scope manipulation, utility suppression and side channels are excluded."
+        },
+        {
+          "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+          "publisher": "Miguel Lourenço, Matthias Neugschwandtner, Nuno Santos and Rodrigo Bruno — INESC-ID, University of Lisbon and Oracle Labs / arXiv",
+          "date": "2026-12-23",
+          "url": "https://arxiv.org/html/2612.38895v1",
+          "mustRead": false,
+          "whatChanged": "Proposes deriving task-specific capabilities from user intent and enforcing resource access at the OS boundary, covering scripts and subprocesses that tool-call-only guardrails may not constrain.",
+          "whyItMatters": "Editorial implication: threat-model actual filesystem, process and network effects beneath approved tools. Keep capability planning and policy artifacts isolated from untrusted skills, and revoke task authority when execution ends.",
+          "worthReading": "Sections 2–3 for the tool-to-OS enforcement gap and proposed sandbox; Section 4 for semantic translation, dynamic enforcement and approval-fatigue challenges.",
+          "limitations": "Vision paper, not an implemented or benchmarked defense. Correct intent-to-resource translation, runtime overhead, dynamic service dependencies and safe escalation remain open research problems."
+        }
+      ]
     }
   ]
 }
